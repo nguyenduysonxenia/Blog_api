@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node dist/index.js",
-    "dev": "nodemon src/index.ts",
-    "build": "tsc -p ."
+    "start": "node init && node dist/index.js",
+    "dev": "node init && nodemon src/index.ts",
+    "build": "node init && tsc -p ."
   },
   "repository": {
     "type": "git",
@@ -28,7 +28,8 @@
     "express": "^4.17.1",
     "jsonwebtoken": "^8.5.1",
     "mongoose": "^5.12.11",
-    "multer": "^1.4.2"
+    "multer": "^1.4.2",
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {
     "@types/cors": "^2.8.10",
